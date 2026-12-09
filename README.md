@@ -15,7 +15,7 @@ An IoT-based automatic irrigation system that monitors soil moisture, temperatur
 - Blynk IoT, MQTT
 
 ## My Contribution
-Team project. I handled the coding, testing and documentation.
+Team project. I handled the creating web, testing and documentation.
 
 ## Files
 - Source code (.txt)
